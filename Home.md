@@ -52,3 +52,18 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Documentação técnica (por categoria)
+
+### Fluxos de negócio
+
+- [Colaboradores da currentCompany](Colaboradores-Lista-CurrentCompany) — contexto `employment` não é `linkType`; regra PF + `peopleLink` vive em `ui-people`
+
+### Módulos do mesmo fluxo
+
+| Módulo | Entrada |
+| --- | --- |
+| `ui-people` | https://github.com/ControleOnline/ui-people/wiki |
+| `ui-customers` | https://github.com/ControleOnline/ui-customers/wiki |
+| `api-platform-people` | https://github.com/ControleOnline/api-platform-people/wiki |
+| App-Home | https://github.com/ControleOnline/app-community/wiki |
